@@ -1,0 +1,104 @@
+<svg width="1200" height="420" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="60" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="25%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="75%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <pattern id="grid2" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg2)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid2)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="48" y="54" fill="#F8FAFC" font-family="Inter, -apple-system, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.5">How Circle Works — Step-by-Step Architecture</text>
+  <text x="48" y="80" fill="#94A3B8" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="500">All cryptography, sanitization, and content moderation run locally inside your browser before anything leaves your device.</text>
+  <rect x="48" y="96" width="1104" height="2" rx="1" fill="url(#accentLine)" fill-opacity="0.45"/>
+
+  <!-- Step 1 -->
+  <rect x="48" y="124" width="200" height="252" rx="16" fill="#111827" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="80" cy="158" r="16" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8"/>
+  <text x="80" y="163" text-anchor="middle" fill="#38BDF8" font-family="Inter, sans-serif" font-size="14" font-weight="800">1</text>
+  <text x="106" y="163" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="700">Launch</text>
+  <text x="66" y="198" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Open Live PWA</text>
+  <text x="66" y="218" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Visit circle09.netlify.app</text>
+  <text x="66" y="236" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">or use ./#calc disguise.</text>
+  <rect x="66" y="264" width="164" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="148" y="284" text-anchor="middle" fill="#38BDF8" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Demo Mode or Sign In</text>
+  <text x="66" y="324" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Offline shell cached</text>
+  <text x="66" y="340" fill="#64748B" font-family="Inter, sans-serif" font-size="11">via sw.js (v9.1)</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M254 250h14m-4-4l4 4-4 4" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="274" y="124" width="200" height="252" rx="16" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="306" cy="158" r="16" fill="#8B5CF6" fill-opacity="0.18" stroke="#8B5CF6"/>
+  <text x="306" y="163" text-anchor="middle" fill="#A78BFA" font-family="Inter, sans-serif" font-size="14" font-weight="800">2</text>
+  <text x="332" y="163" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="700">Key Setup</text>
+  <text x="292" y="198" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Web Crypto Keys</text>
+  <text x="292" y="218" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Generates ECDH P-256</text>
+  <text x="292" y="236" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">&amp; ECDSA P-256 pairs.</text>
+  <rect x="292" y="264" width="164" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="374" y="284" text-anchor="middle" fill="#A78BFA" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">60-Digit Safety QR</text>
+  <text x="292" y="324" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Private keys never</text>
+  <text x="292" y="340" fill="#64748B" font-family="Inter, sans-serif" font-size="11">leave your browser</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M480 250h14m-4-4l4 4-4 4" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="500" y="124" width="200" height="252" rx="16" fill="#111827" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="532" cy="158" r="16" fill="#10B981" fill-opacity="0.18" stroke="#10B981"/>
+  <text x="532" y="163" text-anchor="middle" fill="#34D399" font-family="Inter, sans-serif" font-size="14" font-weight="800">3</text>
+  <text x="558" y="163" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="700">Safety Gate</text>
+  <text x="518" y="198" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Youth &amp; Content Guard</text>
+  <text x="518" y="218" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Under-18 accounts stay</text>
+  <text x="518" y="236" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">locked to Private Mode.</text>
+  <rect x="518" y="264" width="164" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="600" y="284" text-anchor="middle" fill="#34D399" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">DOMPurify + Filter</text>
+  <text x="518" y="324" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Blocks NSFW, spam,</text>
+  <text x="518" y="340" fill="#64748B" font-family="Inter, sans-serif" font-size="11">&amp; unsafe short links</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M706 250h14m-4-4l4 4-4 4" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <rect x="726" y="124" width="200" height="252" rx="16" fill="#111827" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="758" cy="158" r="16" fill="#3B82F6" fill-opacity="0.18" stroke="#3B82F6"/>
+  <text x="758" y="163" text-anchor="middle" fill="#60A5FA" font-family="Inter, sans-serif" font-size="14" font-weight="800">4</text>
+  <text x="784" y="163" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="700">Encrypt v5</text>
+  <text x="744" y="198" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Per-Message Sealing</text>
+  <text x="744" y="218" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">HKDF-SHA-512 derives</text>
+  <text x="744" y="236" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">unique AES-256-GCM key.</text>
+  <rect x="744" y="264" width="164" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="826" y="284" text-anchor="middle" fill="#60A5FA" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">64B Pad + seq Guard</text>
+  <text x="744" y="324" fill="#64748B" font-family="Inter, sans-serif" font-size="11">ECDSA signature stops</text>
+  <text x="744" y="340" fill="#64748B" font-family="Inter, sans-serif" font-size="11">replay &amp; tampering</text>
+
+  <!-- Arrow 4->5 -->
+  <path d="M932 250h14m-4-4l4 4-4 4" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 5 -->
+  <rect x="952" y="124" width="200" height="252" rx="16" fill="#111827" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="984" cy="158" r="16" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B"/>
+  <text x="984" y="163" text-anchor="middle" fill="#FBBF24" font-family="Inter, sans-serif" font-size="14" font-weight="800">5</text>
+  <text x="1010" y="163" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="700">Sync &amp; Lock</text>
+  <text x="970" y="198" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Zero-Knowledge Relay</text>
+  <text x="970" y="218" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Firebase relays sealed</text>
+  <text x="970" y="236" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">payloads in real time.</text>
+  <rect x="970" y="264" width="164" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="1052" y="284" text-anchor="middle" fill="#FBBF24" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">.circlebak + Panic</text>
+  <text x="970" y="324" fill="#64748B" font-family="Inter, sans-serif" font-size="11">PBKDF2 600k backups</text>
+  <text x="970" y="340" fill="#64748B" font-family="Inter, sans-serif" font-size="11">&amp; Ctrl+Shift+L lock</text>
+</svg>

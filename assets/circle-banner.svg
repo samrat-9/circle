@@ -1,0 +1,109 @@
+<svg width="1200" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="55%" stop-color="#0F1424"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 180) scale(260 220)">
+      <stop offset="0%" stop-color="#FF2D55" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#5856D6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 200) scale(280 240)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="80" y1="90" x2="210" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF9F0A"/>
+      <stop offset="48%" stop-color="#FF2D55"/>
+      <stop offset="100%" stop-color="#5856D6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="780" y1="42" x2="1140" y2="358" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2236" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0E1422" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="bubbleSent" x1="880" y1="158" x2="1116" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Base & Glows -->
+  <rect width="1200" height="400" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="28" fill="url(#dots)"/>
+  <rect width="1200" height="400" rx="28" fill="url(#glowLeft)"/>
+  <rect width="1200" height="400" rx="28" fill="url(#glowRight)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="27" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Circle Logo Mark -->
+  <circle cx="144" cy="146" r="56" stroke="#1E293B" stroke-width="16"/>
+  <circle cx="144" cy="146" r="56" stroke="url(#ring)" stroke-width="16" stroke-linecap="round" stroke-dasharray="282 75" transform="rotate(-35 144 146)"/>
+  <circle cx="144" cy="146" r="14" fill="#3B82F6" fill-opacity="0.25"/>
+  <circle cx="144" cy="146" r="6" fill="#60A5FA"/>
+
+  <!-- Brand & Tagline -->
+  <text x="234" y="142" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="62" font-weight="800" letter-spacing="-2">Circle</text>
+  <rect x="424" y="106" width="96" height="28" rx="14" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="472" y="125" text-anchor="middle" fill="#34D399" font-family="Inter, sans-serif" font-size="13" font-weight="700">PWA v9.1</text>
+
+  <text x="236" y="182" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="500">Zero-build private messaging with E2EE v5,</text>
+  <text x="236" y="210" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="400">Under-18 Youth Safety &amp; offline Calculator Disguise.</text>
+
+  <!-- Feature Pills -->
+  <rect x="86" y="254" width="136" height="34" rx="17" fill="#3B82F6" fill-opacity="0.16" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <text x="154" y="276" text-anchor="middle" fill="#60A5FA" font-family="Inter, sans-serif" font-size="13" font-weight="700">ECDH + AES-GCM</text>
+
+  <rect x="234" y="254" width="132" height="34" rx="17" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="300" y="276" text-anchor="middle" fill="#34D399" font-family="Inter, sans-serif" font-size="13" font-weight="700">Youth Safety</text>
+
+  <rect x="378" y="254" width="166" height="34" rx="17" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-opacity="0.45"/>
+  <text x="461" y="276" text-anchor="middle" fill="#FBBF24" font-family="Inter, sans-serif" font-size="13" font-weight="700">Calculator Disguise</text>
+
+  <rect x="556" y="254" width="150" height="34" rx="17" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-opacity="0.5"/>
+  <text x="631" y="276" text-anchor="middle" fill="#A78BFA" font-family="Inter, sans-serif" font-size="13" font-weight="700">Zero-Build HTML</text>
+
+  <!-- Live URL Pill -->
+  <rect x="86" y="308" width="278" height="36" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <circle cx="108" cy="326" r="5" fill="#10B981"/>
+  <text x="124" y="331" fill="#E2E8F0" font-family="Inter, monospace, sans-serif" font-size="14" font-weight="600">Live: circle09.netlify.app</text>
+
+  <!-- Right Side: Glassmorphic App Preview Card -->
+  <rect x="768" y="38" width="380" height="324" rx="22" fill="url(#cardGrad)" stroke="#475569" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- App Header Bar -->
+  <rect x="768" y="38" width="380" height="54" rx="22" fill="#1E293B" fill-opacity="0.7"/>
+  <rect x="768" y="70" width="380" height="22" fill="#1E293B" fill-opacity="0.7"/>
+  <circle cx="798" cy="65" r="12" stroke="url(#ring)" stroke-width="4" stroke-linecap="round" stroke-dasharray="60 16"/>
+  <text x="820" y="70" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="700">Study Group</text>
+  <rect x="1032" y="53" width="96" height="24" rx="12" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="1080" y="69" text-anchor="middle" fill="#34D399" font-family="Inter, sans-serif" font-size="11" font-weight="700">E2EE v5</text>
+
+  <!-- Incoming Message -->
+  <rect x="790" y="110" width="244" height="52" rx="14" fill="#1E293B" stroke="#334155"/>
+  <text x="806" y="132" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13" font-weight="500">Ready for the 25m focus sprint?</text>
+  <text x="806" y="150" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Verified · seq #41</text>
+
+  <!-- Outgoing Message -->
+  <rect x="886" y="176" width="240" height="52" rx="14" fill="url(#bubbleSent)"/>
+  <text x="902" y="198" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="13" font-weight="600">Keys verified! Starting /focus 25</text>
+  <text x="902" y="216" fill="#DBEAFE" font-family="Inter, sans-serif" font-size="11">AES-256-GCM · seq #42</text>
+
+  <!-- Interactive Tool & Disguise Strip -->
+  <rect x="790" y="244" width="160" height="44" rx="12" fill="#0F172A" stroke="#334155"/>
+  <text x="806" y="264" fill="#A78BFA" font-family="Inter, sans-serif" font-size="12" font-weight="700">/wheel  /md  /snap</text>
+  <text x="806" y="279" fill="#64748B" font-family="Inter, sans-serif" font-size="10.5">Rich Slash Tools</text>
+
+  <rect x="962" y="244" width="164" height="44" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.45"/>
+  <text x="978" y="264" fill="#FBBF24" font-family="Inter, sans-serif" font-size="12" font-weight="700">Ctrl+Shift+L</text>
+  <text x="978" y="279" fill="#64748B" font-family="Inter, sans-serif" font-size="10.5">Panic Calc Disguise</text>
+
+  <!-- Bottom Input Bar -->
+  <rect x="790" y="302" width="336" height="40" rx="20" fill="#0B1120" stroke="#334155"/>
+  <text x="812" y="327" fill="#64748B" font-family="Inter, sans-serif" font-size="12.5">Type an encrypted message or /command...</text>
+  <circle cx="1104" cy="322" r="13" fill="#3B82F6"/>
+  <path d="M1100 322h8m-3-3l3 3-3 3" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
